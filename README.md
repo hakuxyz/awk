@@ -1,3 +1,5 @@
+[![Codeberg](https://img.shields.io/badge/mirror-Codeberg-2185D0?logo=codeberg&logoColor=white)](https://codeberg.org/hakuxyz/awk)
+
 # awk
 
 [![CI](https://github.com/hakuxyz/awk/actions/workflows/ci.yml/badge.svg)](https://github.com/hakuxyz/awk/actions/workflows/ci.yml)
