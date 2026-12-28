@@ -1393,7 +1393,7 @@ impl Interp {
                 let n = match name {
                     "sin" => x.sin(),
                     "cos" => x.cos(),
-                    "atan2" => y.atan2(x),
+                    "atan2" => x.atan2(y),
                     "log" => x.ln(),
                     "exp" => x.exp(),
                     "sqrt" => x.sqrt(),

@@ -40,6 +40,16 @@ fn arithmetic() {
 }
 
 #[test]
+fn atan2_argument_order() {
+    let (out, code) = awk(
+        r#"BEGIN { printf "%.6f %.6f %.6f\n", atan2(1,0), atan2(0,1), atan2(-1,0) }"#,
+        "",
+    );
+    assert_eq!(out, "1.570796 0.000000 -1.570796\n");
+    assert_eq!(code, 0);
+}
+
+#[test]
 fn for_sum() {
     let (out, _) = awk(r#"BEGIN { s=0; for (i=1; i<=10; i++) s+=i; print s }"#, "");
     assert_eq!(out, "55\n");
